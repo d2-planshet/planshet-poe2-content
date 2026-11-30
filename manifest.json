@@ -1,0 +1,10 @@
+{
+ "version": 1,
+ "files": {
+  "craft.json": "dc76a25fc8c9f95de516680721ec6613e4892870ca02868eb2c195af72f6fe8b",
+  "farm.json": "15f02af7428c2161fdcb448d15ab6bc8071b063afc0a96a7799ac61597ff8a4f",
+  "meta.json": "3bfc6cc5ff368893dbc7acd444732d5a661dd74fa88c6cb7d09e7b5945132d75"
+ },
+ "banner": null,
+ "sig": "ec5b8e2a276bd0d81aff566c9c2428eb46bcf969fedc6ed1a56b443b5424bec7524385f70a679d0dbd3d7d25b8d0a7c0880bb721f0661059384352e1d8a27c05"
+}
