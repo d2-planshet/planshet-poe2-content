@@ -1,0 +1,797 @@
+{
+ "rule": "Rule: armour slots (helmet/body/gloves/boots/shield/buckler) -> highest-drop-level base of\n    every defence type (ties kept); rings/amulets/belts/jewels -> all (minus unique-only bases);\n    focus/quiver -> top 2 by drop level; every weapon class -> top 2 by drop level.",
+ "bases": [
+  {
+   "base": "Veridical Chain",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 52
+  },
+  {
+   "base": "Absent Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 50
+  },
+  {
+   "base": "Lament Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 42
+  },
+  {
+   "base": "Portent Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 42
+  },
+  {
+   "base": "Corona Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 40
+  },
+  {
+   "base": "Gold Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 35
+  },
+  {
+   "base": "Solar Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 30
+  },
+  {
+   "base": "Stellar Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 25
+  },
+  {
+   "base": "Bloodstone Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 18
+  },
+  {
+   "base": "Lunar Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 14
+  },
+  {
+   "base": "Amber Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 8
+  },
+  {
+   "base": "Jade Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 8
+  },
+  {
+   "base": "Lapis Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 8
+  },
+  {
+   "base": "Pearlescent Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 8
+  },
+  {
+   "base": "Azure Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 1
+  },
+  {
+   "base": "Crimson Amulet",
+   "class": "Amulet",
+   "slot": "amulet",
+   "drop_level": 1
+  },
+  {
+   "base": "Fine Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 62
+  },
+  {
+   "base": "Utility Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 55
+  },
+  {
+   "base": "Heavy Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 50
+  },
+  {
+   "base": "Stalking Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 50
+  },
+  {
+   "base": "Double Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 44
+  },
+  {
+   "base": "Mail Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 40
+  },
+  {
+   "base": "Forking Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 32
+  },
+  {
+   "base": "Invoking Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 32
+  },
+  {
+   "base": "Sinew Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 32
+  },
+  {
+   "base": "Ornate Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 31
+  },
+  {
+   "base": "Plate Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 25
+  },
+  {
+   "base": "Long Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 20
+  },
+  {
+   "base": "Wide Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 14
+  },
+  {
+   "base": "Linen Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 1
+  },
+  {
+   "base": "Rawhide Belt",
+   "class": "Belt",
+   "slot": "belt",
+   "drop_level": 1
+  },
+  {
+   "base": "Grand Regalia",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 65
+  },
+  {
+   "base": "Grasping Mail",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 65
+  },
+  {
+   "base": "Sacrificial Regalia",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 65
+  },
+  {
+   "base": "Thane Mail",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 80
+  },
+  {
+   "base": "Seastorm Mantle",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 80
+  },
+  {
+   "base": "Austere Garb",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 80
+  },
+  {
+   "base": "Warlord Cuirass",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 80
+  },
+  {
+   "base": "Corsair Coat",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 80
+  },
+  {
+   "base": "Feathered Raiment",
+   "class": "Body Armour",
+   "slot": "body_armour",
+   "drop_level": 80
+  },
+  {
+   "base": "Grand Cuisses",
+   "class": "Boots",
+   "slot": "boots",
+   "drop_level": 65
+  },
+  {
+   "base": "Blacksteel Sabatons",
+   "class": "Boots",
+   "slot": "boots",
+   "drop_level": 80
+  },
+  {
+   "base": "Cryptic Leggings",
+   "class": "Boots",
+   "slot": "boots",
+   "drop_level": 80
+  },
+  {
+   "base": "Daggerfoot Shoes",
+   "class": "Boots",
+   "slot": "boots",
+   "drop_level": 80
+  },
+  {
+   "base": "Tasalian Greaves",
+   "class": "Boots",
+   "slot": "boots",
+   "drop_level": 80
+  },
+  {
+   "base": "Drakeskin Boots",
+   "class": "Boots",
+   "slot": "boots",
+   "drop_level": 80
+  },
+  {
+   "base": "Sekhema Sandals",
+   "class": "Boots",
+   "slot": "boots",
+   "drop_level": 80
+  },
+  {
+   "base": "Fanatic Bow",
+   "class": "Bow",
+   "slot": "weapon_2h",
+   "drop_level": 79
+  },
+  {
+   "base": "Gemini Bow",
+   "class": "Bow",
+   "slot": "weapon_2h",
+   "drop_level": 78
+  },
+  {
+   "base": "Desert Buckler",
+   "class": "Buckler",
+   "slot": "offhand",
+   "drop_level": 80
+  },
+  {
+   "base": "Talon Claw",
+   "class": "Claw",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Piercing Claw",
+   "class": "Claw",
+   "slot": "weapon_1h",
+   "drop_level": 55
+  },
+  {
+   "base": "Siege Crossbow",
+   "class": "Crossbow",
+   "slot": "weapon_2h",
+   "drop_level": 79
+  },
+  {
+   "base": "Elegant Crossbow",
+   "class": "Crossbow",
+   "slot": "weapon_2h",
+   "drop_level": 78
+  },
+  {
+   "base": "Cinquedea",
+   "class": "Dagger",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Arcane Dirk",
+   "class": "Dagger",
+   "slot": "weapon_1h",
+   "drop_level": 56
+  },
+  {
+   "base": "Abyssal Flail",
+   "class": "Flail",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Great Flail",
+   "class": "Flail",
+   "slot": "weapon_1h",
+   "drop_level": 58
+  },
+  {
+   "base": "Tasalian Focus",
+   "class": "Focus",
+   "slot": "offhand",
+   "drop_level": 80
+  },
+  {
+   "base": "Sacred Focus",
+   "class": "Focus",
+   "slot": "offhand",
+   "drop_level": 75
+  },
+  {
+   "base": "Grand Manchettes",
+   "class": "Gloves",
+   "slot": "gloves",
+   "drop_level": 65
+  },
+  {
+   "base": "Blacksteel Gauntlets",
+   "class": "Gloves",
+   "slot": "gloves",
+   "drop_level": 80
+  },
+  {
+   "base": "Adherent Cuffs",
+   "class": "Gloves",
+   "slot": "gloves",
+   "drop_level": 80
+  },
+  {
+   "base": "Secured Wraps",
+   "class": "Gloves",
+   "slot": "gloves",
+   "drop_level": 80
+  },
+  {
+   "base": "Massive Mitts",
+   "class": "Gloves",
+   "slot": "gloves",
+   "drop_level": 80
+  },
+  {
+   "base": "Polished Bracers",
+   "class": "Gloves",
+   "slot": "gloves",
+   "drop_level": 80
+  },
+  {
+   "base": "Sirenscale Gloves",
+   "class": "Gloves",
+   "slot": "gloves",
+   "drop_level": 80
+  },
+  {
+   "base": "Grand Visage",
+   "class": "Helmet",
+   "slot": "helmet",
+   "drop_level": 65
+  },
+  {
+   "base": "Gladiatorial Helm",
+   "class": "Helmet",
+   "slot": "helmet",
+   "drop_level": 80
+  },
+  {
+   "base": "Cryptic Crown",
+   "class": "Helmet",
+   "slot": "helmet",
+   "drop_level": 80
+  },
+  {
+   "base": "Grinning Mask",
+   "class": "Helmet",
+   "slot": "helmet",
+   "drop_level": 80
+  },
+  {
+   "base": "Imperial Greathelm",
+   "class": "Helmet",
+   "slot": "helmet",
+   "drop_level": 80
+  },
+  {
+   "base": "Freebooter Cap",
+   "class": "Helmet",
+   "slot": "helmet",
+   "drop_level": 80
+  },
+  {
+   "base": "Ancestral Tiara",
+   "class": "Helmet",
+   "slot": "helmet",
+   "drop_level": 80
+  },
+  {
+   "base": "Diamond",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Emerald",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Ruby",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Sapphire",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Time-Lost Diamond",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Time-Lost Emerald",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Time-Lost Ruby",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Time-Lost Sapphire",
+   "class": "Jewel",
+   "slot": "jewel",
+   "drop_level": 20
+  },
+  {
+   "base": "Dread Hatchet",
+   "class": "One Hand Axe",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Profane Cleaver",
+   "class": "One Hand Axe",
+   "slot": "weapon_1h",
+   "drop_level": 54
+  },
+  {
+   "base": "Fortified Hammer",
+   "class": "One Hand Mace",
+   "slot": "weapon_1h",
+   "drop_level": 79
+  },
+  {
+   "base": "Akoyan Club",
+   "class": "One Hand Mace",
+   "slot": "weapon_1h",
+   "drop_level": 78
+  },
+  {
+   "base": "Dark Blade",
+   "class": "One Hand Sword",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Commander Sword",
+   "class": "One Hand Sword",
+   "slot": "weapon_1h",
+   "drop_level": 54
+  },
+  {
+   "base": "Visceral Quiver",
+   "class": "Quiver",
+   "slot": "offhand",
+   "drop_level": 65
+  },
+  {
+   "base": "Volant Quiver",
+   "class": "Quiver",
+   "slot": "offhand",
+   "drop_level": 61
+  },
+  {
+   "base": "Biostatic Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 52
+  },
+  {
+   "base": "Oneiric Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 47
+  },
+  {
+   "base": "Unset Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 44
+  },
+  {
+   "base": "Abyssal Signet",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Breach Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Gold Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Grasping Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Kinetic Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Mnemonic Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Refined Breach Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Vitalic Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 40
+  },
+  {
+   "base": "Prismatic Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 35
+  },
+  {
+   "base": "Two-Stone Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 35
+  },
+  {
+   "base": "Pearl Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 32
+  },
+  {
+   "base": "Emerald Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 26
+  },
+  {
+   "base": "Amethyst Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 20
+  },
+  {
+   "base": "Topaz Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 16
+  },
+  {
+   "base": "Sapphire Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 12
+  },
+  {
+   "base": "Ruby Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 8
+  },
+  {
+   "base": "Iron Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 1
+  },
+  {
+   "base": "Lazuli Ring",
+   "class": "Ring",
+   "slot": "ring",
+   "drop_level": 1
+  },
+  {
+   "base": "Hallowed Sceptre",
+   "class": "Sceptre",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Pious Sceptre",
+   "class": "Sceptre",
+   "slot": "weapon_1h",
+   "drop_level": 58
+  },
+  {
+   "base": "Golden Targe",
+   "class": "Shield",
+   "slot": "offhand",
+   "drop_level": 80
+  },
+  {
+   "base": "Blacksteel Crest Shield",
+   "class": "Shield",
+   "slot": "offhand",
+   "drop_level": 80
+  },
+  {
+   "base": "Tawhoan Tower Shield",
+   "class": "Shield",
+   "slot": "offhand",
+   "drop_level": 80
+  },
+  {
+   "base": "Grand Spear",
+   "class": "Spear",
+   "slot": "weapon_1h",
+   "drop_level": 79
+  },
+  {
+   "base": "Akoyan Spear",
+   "class": "Spear",
+   "slot": "weapon_1h",
+   "drop_level": 78
+  },
+  {
+   "base": "Permafrost Staff",
+   "class": "Staff",
+   "slot": "weapon_2h",
+   "drop_level": 75
+  },
+  {
+   "base": "Reflecting Staff",
+   "class": "Staff",
+   "slot": "weapon_2h",
+   "drop_level": 70
+  },
+  {
+   "base": "Maji Talisman",
+   "class": "Talisman",
+   "slot": "weapon_2h",
+   "drop_level": 79
+  },
+  {
+   "base": "Fungal Talisman",
+   "class": "Talisman",
+   "slot": "weapon_2h",
+   "drop_level": 78
+  },
+  {
+   "base": "Vile Greataxe",
+   "class": "Two Hand Axe",
+   "slot": "weapon_2h",
+   "drop_level": 65
+  },
+  {
+   "base": "Monument Greataxe",
+   "class": "Two Hand Axe",
+   "slot": "weapon_2h",
+   "drop_level": 57
+  },
+  {
+   "base": "Ruination Maul",
+   "class": "Two Hand Mace",
+   "slot": "weapon_2h",
+   "drop_level": 79
+  },
+  {
+   "base": "Fanatic Greathammer",
+   "class": "Two Hand Mace",
+   "slot": "weapon_2h",
+   "drop_level": 78
+  },
+  {
+   "base": "Ultra Greatsword",
+   "class": "Two Hand Sword",
+   "slot": "weapon_2h",
+   "drop_level": 65
+  },
+  {
+   "base": "Regalia Longsword",
+   "class": "Two Hand Sword",
+   "slot": "weapon_2h",
+   "drop_level": 54
+  },
+  {
+   "base": "Dueling Wand",
+   "class": "Wand",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Runic Fork",
+   "class": "Wand",
+   "slot": "weapon_1h",
+   "drop_level": 65
+  },
+  {
+   "base": "Aegis Quarterstaff",
+   "class": "Warstaff",
+   "slot": "weapon_2h",
+   "drop_level": 79
+  },
+  {
+   "base": "Bolting Quarterstaff",
+   "class": "Warstaff",
+   "slot": "weapon_2h",
+   "drop_level": 78
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+name: bases
+
+on:
+  schedule:
+    - cron: "41 * * * *"   # каждый час небольшой порцией: Cloudflare GGG режет частые запросы
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: "time budget, minutes"
+        default: "12"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bases
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch white base prices (trade2)
+        # скрипт сам останавливается по бюджету/лимитам и сохраняет частичный результат;
+        # при блокировке трейда он пишет ::warning:: и выходит с кодом 0, коммит просто не появится
+        run: python tools/fetch_base_prices.py --league "Forbidden Rites" --buckets 82 --slow 2 --budget-min "${{ github.event.inputs.budget || '12' }}"
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "Planshet Agenta"
+          git config user.email "planshet-agenta@users.noreply.github.com"
+          [ -d bases ] || exit 0
+          git add bases
+          git diff --cached --quiet && exit 0
+          git commit -q -m "bases $(date -u +%F\ %H:%M)"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
