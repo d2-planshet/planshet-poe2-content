@@ -495,9 +495,15 @@ def main() -> int:
     entries = {k: v for k, v in entries.items() if k in keys_tracked}
 
     # job order: never priced first, then oldest; the 82+ bucket before 75-81 on ties
+    # внутри одной «давности» чередуем слоты (шлем, кольцо, оружие…), чтобы рейтинг сразу был разнообразным
+    order_in_slot, seen = {}, {}
+    for b in tracked:
+        s_ = b.get("slot", "")
+        order_in_slot[(b["base"], b["class"])] = seen.get(s_, 0)
+        seen[s_] = seen.get(s_, 0) + 1
     jobs = [(b, bk) for b in tracked for bk in buckets]
     jobs.sort(key=lambda j: (entries.get((j[0]["base"], j[0]["class"], j[1][0]), {}).get("updated", ""),
-                             -j[1][0]))
+                             -j[1][0], order_in_slot.get((j[0]["base"], j[0]["class"]), 0), j[0].get("slot", "")))
     done, errors, stopped = 0, 0, None
     for b, bk in jobs:
         key = (b["base"], b["class"], bk[0])
