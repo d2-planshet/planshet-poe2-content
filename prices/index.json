@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-07T19:55:04+00:00",
+ "updated": "2026-12-08T01:45:51+00:00",
  "leagues": [
-  {
-   "league": "Forbidden Rites",
-   "file": "forbidden-rites.json"
-  },
-  {
-   "league": "Runes of Aldur",
-   "file": "runes-of-aldur.json"
-  },
-  {
-   "league": "HC Forbidden Rites",
-   "file": "hc-forbidden-rites.json"
-  },
-  {
-   "league": "HC Runes of Aldur",
-   "file": "hc-runes-of-aldur.json"
-  },
   {
    "league": "Standard",
    "file": "standard.json"
