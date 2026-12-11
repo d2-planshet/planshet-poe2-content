@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T14:05:31+00:00",
+ "updated": "2026-12-11T19:52:39+00:00",
  "leagues": [
+  {
+   "league": "Conquerors of Wraeclast",
+   "file": "conquerors-of-wraeclast.json"
+  },
+  {
+   "league": "HC Conquerors of Wraeclast",
+   "file": "hc-conquerors-of-wraeclast.json"
+  },
   {
    "league": "Standard",
    "file": "standard.json"
@@ -8,6 +16,14 @@
   {
    "league": "Hardcore",
    "file": "hardcore.json"
+  },
+  {
+   "league": "Early Access",
+   "file": "early-access.json"
+  },
+  {
+   "league": "HC Early Access",
+   "file": "hc-early-access.json"
   }
  ]
 }
